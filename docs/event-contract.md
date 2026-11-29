@@ -45,7 +45,7 @@ lifecycle과 terminal batching을 구현하거나 해석하는 권위는 공유 
 ## Pi host lifecycle 관찰
 
 `pi-schema`를 포함한 개발 graph는 exact Pi `1.5.1`이며 current compatibility CI는
-exact `1.6.0`을 검사합니다. `0.85.1`은 별도 legacy compatibility lane으로 유지합니다. Pi의 `agent_end`는
+exact `1.7.0`을 검사합니다. `0.85.1`은 별도 legacy compatibility lane으로 유지합니다. Pi의 `agent_end`는
 low-level run의 경계이므로 retry, compaction recovery, queued work 또는
 `agent_before_settle` continuation 뒤의 `agent_settled`까지 부모 activity와 usage를
 유지합니다. terminal·completion attention·feed `Stop`·final clear는 settlement에서만
