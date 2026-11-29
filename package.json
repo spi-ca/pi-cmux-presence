@@ -1,6 +1,6 @@
 {
   "name": "pi-cmux-presence",
-  "version": "2026.1121.1",
+  "version": "2026.1129.1",
   "description": "Socket-only cmux presence observer for Pi",
   "private": true,
   "type": "module",
