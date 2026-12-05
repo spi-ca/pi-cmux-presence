@@ -30,8 +30,8 @@ jobs:
             pi-graph: '{"@earendil-works/pi-agent-core":"1.5.1","@earendil-works/pi-ai":"1.5.1","@earendil-works/pi-codemode":"1.5.1","@earendil-works/pi-coding-agent":"1.5.1","@earendil-works/pi-mcp":"1.5.1","@earendil-works/pi-schema":"1.5.1","@earendil-works/pi-telemetry":"1.5.1","@earendil-works/pi-tui":"1.5.1"}'
           - lane: current compatibility
             bun-version: latest
-            pi-version: 1.7.0
-            pi-graph: '{"@earendil-works/pi-agent-core":"1.7.0","@earendil-works/pi-ai":"1.7.0","@earendil-works/pi-codemode":"1.7.0","@earendil-works/pi-coding-agent":"1.7.0","@earendil-works/pi-mcp":"1.7.0","@earendil-works/pi-schema":"1.7.0","@earendil-works/pi-telemetry":"1.7.0","@earendil-works/pi-tui":"1.7.0"}'
+            pi-version: 1.8.0
+            pi-graph: '{"@earendil-works/pi-agent-core":"1.8.0","@earendil-works/pi-ai":"1.8.0","@earendil-works/pi-codemode":"1.8.0","@earendil-works/pi-coding-agent":"1.8.0","@earendil-works/pi-mcp":"1.8.0","@earendil-works/pi-schema":"1.8.0","@earendil-works/pi-telemetry":"1.8.0","@earendil-works/pi-tui":"1.8.0"}'
           - lane: legacy compatibility
             bun-version: latest
             pi-version: 0.85.1
