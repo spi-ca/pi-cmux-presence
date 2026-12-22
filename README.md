@@ -77,7 +77,7 @@ V1의 workspace 대상은 항상 `--tab=<CMUX_WORKSPACE_ID>`입니다. `set_stat
 
 ## Shared presence contract
 
-공유 presence의 protocol·lifecycle·terminal semantics는 고정 tag의 [canonical Protocol](https://github.com/spi-ca/pi-presence/blob/v2-20261013-1/docs/protocol.md), [Lifecycle](https://github.com/spi-ca/pi-presence/blob/v2-20261013-1/docs/lifecycle.md), [Terminal batches](https://github.com/spi-ca/pi-presence/blob/v2-20261013-1/docs/terminal-batch.md)를 기준으로 합니다. 이 패키지는 이를 재정의하지 않고 cmux projection, presentation, socket policy와 observer authority만 다룹니다.
+공유 presence의 protocol·lifecycle·terminal semantics는 고정 tag의 [canonical Protocol](https://github.com/spi-ca/pi-presence/blob/v2-20261223-1/docs/protocol.md), [Lifecycle](https://github.com/spi-ca/pi-presence/blob/v2-20261223-1/docs/lifecycle.md), [Terminal batches](https://github.com/spi-ca/pi-presence/blob/v2-20261223-1/docs/terminal-batch.md)를 기준으로 합니다. 이 패키지는 이를 재정의하지 않고 cmux projection, presentation, socket policy와 observer authority만 다룹니다.
 
 ## 개인정보와 전송 범위
 
